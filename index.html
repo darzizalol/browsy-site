@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browsy</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background-color: #0a051c;
+            color: #fff8d2;
+            font-family: 'Space Mono', monospace;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+
+        @import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap');
+
+        .container {
+            max-width: 560px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .badge {
+            display: inline-block;
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #f4b446;
+            border: 1px solid #c47a14;
+            padding: 4px 12px;
+            margin-bottom: 32px;
+        }
+
+        h1 {
+            font-size: 36px;
+            font-weight: 700;
+            color: #fff8d2;
+            margin-bottom: 16px;
+            letter-spacing: -1px;
+        }
+
+        .tagline {
+            font-size: 13px;
+            line-height: 1.8;
+            color: rgba(255, 248, 210, 0.7);
+            margin-bottom: 48px;
+        }
+
+        .features {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            margin-bottom: 48px;
+            text-align: left;
+        }
+
+        .feature {
+            border: 1px solid #c47a14;
+            padding: 16px 20px;
+            background-color: rgba(20, 10, 5, 0.6);
+        }
+
+        .feature-title {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #f4b446;
+            margin-bottom: 6px;
+        }
+
+        .feature-desc {
+            font-size: 11px;
+            color: rgba(255, 248, 210, 0.75);
+            line-height: 1.7;
+        }
+
+        .cta {
+            display: inline-block;
+            background-color: rgba(20, 10, 5, 0.6);
+            color: #ffdc8c;
+            border: 1px solid #c47a14;
+            font-family: 'Space Mono', monospace;
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            padding: 14px 28px;
+            text-decoration: none;
+            box-shadow: 3px 3px 0px rgba(30, 12, 0, 0.8);
+            transition: background-color 0.1s, border-color 0.1s;
+            margin-bottom: 48px;
+            display: block;
+        }
+
+        .cta:hover {
+            background-color: rgba(40, 20, 5, 0.75);
+            border-color: #f0a028;
+        }
+
+        footer {
+            font-size: 9px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: rgba(255, 248, 210, 0.3);
+            line-height: 2;
+        }
+
+        footer a {
+            color: rgba(244, 180, 70, 0.6);
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: #f4b446;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="badge">Firefox Extension · Beta</div>
+
+        <h1>Browsy</h1>
+
+        <p class="tagline">
+            A pixel art desktop pet that lives on every webpage.<br>
+            Click it to summarize the page or catch up on your Gmail — powered by Claude.
+        </p>
+
+        <div class="features">
+            <div class="feature">
+                <div class="feature-title">📄 Page Summarizer</div>
+                <div class="feature-desc">Click the pet on any page to get a concise 2–3 sentence summary of the content using Claude.</div>
+            </div>
+            <div class="feature">
+                <div class="feature-title">📧 Gmail Digest</div>
+                <div class="feature-desc">Read today's unread emails at a glance. Browsy extracts action items, highlights newsletters, and gives you a summary — all without leaving the current tab.</div>
+            </div>
+            <div class="feature">
+                <div class="feature-title">🔑 Your API Key</div>
+                <div class="feature-desc">Browsy uses your own Claude API key. Your data is sent directly to Anthropic — never to any third-party server.</div>
+            </div>
+        </div>
+
+        <a class="cta" href="https://addons.mozilla.org/firefox/addon/browsy/" target="_blank">
+            Install on Firefox →
+        </a>
+
+        <footer>
+            Built by <a href="https://github.com/darzizalol" target="_blank">darzizalol</a>
+            &nbsp;·&nbsp;
+            <a href="privacy.html">Privacy Policy</a>
+        </footer>
+    </div>
+</body>
+</html>
