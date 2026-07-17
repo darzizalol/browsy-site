@@ -290,12 +290,28 @@
         const submitBtn = document.getElementById("suggest-submit");
         const status = document.getElementById("suggest-status");
 
+        function openSuggestForm({ focus = true } = {}) {
+            form.classList.add("open");
+            toggle.scrollIntoView({ behavior: "smooth", block: "start" });
+            if (focus) {
+                document.getElementById("suggest-message").focus();
+            }
+        }
+
         toggle.addEventListener("click", () => {
             form.classList.toggle("open");
             if (form.classList.contains("open")) {
                 document.getElementById("suggest-message").focus();
             }
         });
+
+        function handleSuggestHash() {
+            if (location.hash === "#suggest") {
+                openSuggestForm();
+            }
+        }
+        window.addEventListener("hashchange", handleSuggestHash);
+        handleSuggestHash();
 
         form.addEventListener("submit", async (e) => {
             e.preventDefault();
